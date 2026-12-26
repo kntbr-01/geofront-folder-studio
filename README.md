@@ -1,5 +1,7 @@
 # GEOFRONT Folder Studio
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/kntbr01)
+
 [Español](README.es.md) · [Visual installation guide](INSTALLATION_GUIDE.html)
 
 **Version 1.0.0 · Linux / KDE Plasma 6 / Dolphin**
