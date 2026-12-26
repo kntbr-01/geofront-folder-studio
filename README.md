@@ -4,6 +4,8 @@
 
 [Español](README.es.md) · [Visual installation guide](INSTALLATION_GUIDE.html)
 
+🎨 [Download 272 free folder icons](https://github.com/kntbr-01/geofront-folder-collections/releases/tag/v1.0.0)
+
 **Version 1.0.0 · Linux / KDE Plasma 6 / Dolphin**
 
 Personalise folder icons locally with a graphical editor. Choose original

@@ -4,6 +4,8 @@
 
 [English](README.md) · [Guía gráfica](GUIA_INSTALACION.html)
 
+🎨 [Descarga 272 iconos de carpeta gratuitos](https://github.com/kntbr-01/geofront-folder-collections/releases/tag/v1.0.0)
+
 **Versión 1.0.0 · Linux / KDE Plasma 6 / Dolphin**
 
 Personaliza los iconos de tus carpetas desde una interfaz gráfica. Combina
