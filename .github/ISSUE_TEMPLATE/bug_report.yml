@@ -1,0 +1,31 @@
+name: Bug report / Incidencia
+description: Report a non-security bug using fictional data
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: GEOFRONT version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Distribution, Plasma, Dolphin, Python/Qt, filesystem
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Fictional reproduction, expected and actual behaviour
+      description: Do not include personal paths, journals, backups or imported icons.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and scope
+      options:
+        - label: I have removed private information and this is not a security vulnerability.
+          required: true

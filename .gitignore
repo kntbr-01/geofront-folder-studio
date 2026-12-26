@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.gfs-lab-state/
+.gfs-*.tmp
+.gfs-*test-*/
+.gfs-clean-*/
+.gfs-alpha-*/
+.gfs-beta-test-*/
+GFS-PRUEBA/
+GFS-02-VALIDACION-*/
+*.zip
+*.zip.sha256
+*.log
+.geofront-installed.json

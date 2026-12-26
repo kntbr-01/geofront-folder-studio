@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>GEOFRONT — icono de laboratorio</title>
+  <path d="M8 29Q8 23 14 23H45L58 35H113Q120 35 120 42V103Q120 108 114 108H14Q8 108 8 102Z" fill="#80602c"/>
+  <path d="M8 48Q8 42 14 42H114Q120 42 120 48V102Q120 108 114 108H14Q8 108 8 102Z" fill="#e7ad50" stroke="#f8cb7c" stroke-width="2"/>
+  <path d="M19 54v37l8 7h15m67-44v37l-8 7H86" stroke="#80602c" stroke-width="2" fill="none"/>
+  <path d="M76 67a17 17 0 1 0 0 20V77H64" fill="none" stroke="#2b2924" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

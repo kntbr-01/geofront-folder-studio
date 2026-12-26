@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GEOFRONT Folder Studio · Visual guide 1.0.0</title>
+<style>
+:root{color-scheme:dark;--bg:#181b1e;--panel:#22272a;--line:#3a4249;--text:#e7e9e9;--muted:#a9b0b4;--amber:#e7ad50}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,sans-serif}
+main{max-width:1080px;margin:auto;padding:36px 24px 64px}header{display:flex;align-items:center;gap:20px;margin-bottom:32px}
+header img{width:78px;height:78px}h1{font-size:clamp(25px,4vw,36px);line-height:1.15;margin:0;color:var(--amber)}
+h2{font-size:23px;margin:0 0 15px;color:var(--amber)}h3{margin:20px 0 8px}p,ul,ol{margin:9px 0 14px}a{color:#f3c678}
+section{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:15px;margin-bottom:22px}
+figure{margin:20px 0 8px}figure img{display:block;width:100%;height:auto;border-radius:9px;border:1px solid var(--line)}
+figure.compact img{max-width:750px;margin:auto}figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 27px}nav a{text-decoration:none;border-bottom:1px solid var(--line)}
+code,pre{font:0.94em/1.5 ui-monospace,monospace;color:#f6cb83}
+pre{overflow:auto;background:#181b1e;padding:14px;border:1px solid var(--line);border-radius:8px}
+.callout{border-left:3px solid var(--amber);padding:10px 16px;background:#302b20;margin:16px 0;color:#f4dfbc}
+.muted{color:var(--muted)}footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted)}
+@media(max-width:600px){main{padding:20px 12px}section{padding:17px}header img{width:58px;height:58px}}
+@media print{body{background:white;color:black}section{background:white;border:1px solid #bbb;break-inside:avoid}h1,h2,a,code{color:#704600}pre{white-space:pre-wrap;background:#f4f4f4;color:#333}figcaption,.muted,footer{color:#444}}
+</style></head>
+<body><main>
+<header><img src="assets/geofront-app.svg" alt="Original GEOFRONT icon"><div><h1>GEOFRONT / Folder Studio</h1><p class="muted">Visual guide · 1.0.0 · KDE Plasma 6 / Dolphin</p></div></header>
+<nav aria-label="Contents"><a href="#install">Install</a><a href="#customize">Customize</a><a href="#language">Language</a><a href="#favorites">Favorites</a><a href="#restore">Restore</a><a href="#diagnostics">Diagnostics</a><a href="#remove">Uninstall</a><a href="GUIA_INSTALACION.html">Español</a></nav>
+<section id="install"><h2>Installation</h2><p>Linux with KDE Plasma 6 and Dolphin, Python 3.10+ and Qt Widgets / QtSvg. Prefer the distribution's PySide6 (Qt 6). The 0.5.2 base was validated on CachyOS and minimal Kubuntu 26.04.1 LTS.</p>
+<ol><li>Download the trusted ZIP and verify its SHA-256. Extract it into an ordinary folder in HOME.</li><li>In Dolphin, open <strong>instalar.sh</strong> and choose Run. The manager opens if Qt is available. Supported Kubuntu installations may offer official Qt packages via polkit; you may cancel.</li><li>Click <strong>Install GEOFRONT 1.0.0</strong> and confirm. GFS-PRUEBA is created if absent and no historical backups require the original folder.</li><li>Click Open Folder Studio, use the KDE application menu or right-click a folder → Customize with GEOFRONT · 1.0.0.</li></ol>
+<figure class="compact"><img src="docs/images/instalador-en.png" alt="English installation manager, not installed"><figcaption>Graphical manager before confirmation, isolated test environment.</figcaption></figure>
+<div class="callout">GEOFRONT itself never runs with administrator privileges. Only the separate system package installation may request authorization.</div></section>
+<section id="customize"><h2>Customize in three steps</h2><ol><li><strong>Folders.</strong> Add test folders and check the selection; the Dolphin context menu prepares targets without applying changes.</li><li><strong>Design.</strong> Select a shape, color and symbol, or import your own SVG, PNG or ICO. Review all preview sizes.</li><li><strong>Preview.</strong> Click Apply icon… and review the exact paths before confirming.</li></ol>
+<figure><img src="docs/images/editor-en.png" alt="English editor, test mode, folder selection, design and preview"><figcaption>Editor with fictional example folders.</figcaption></figure>
+<p>Test mode is the default. Enable normal mode… requires consent per session and restricts destinations to specific local folders in HOME. Use only fictional data in controlled testing. Contents and subfolders are not modified automatically.</p></section>
+<section id="language"><h2>Language</h2><p>Open Settings → Language. Choose Automatic, Español or English and save. The editor updates without applying any icons or changing the selection. The preference is saved privately; the setup manager uses it next time. KDE/Dolphin menus follow KDE's locale.</p>
+<figure class="compact"><img src="docs/images/ajustes-en.png" alt="English language selector with Automatic, Español and English"><figcaption>Persistent language preference.</figcaption></figure></section>
+<section id="favorites"><h2>Library and favorites</h2><p>Save with name… lets you reuse a design or validated icon. Library and favorites… provides search and favorites. The store keeps an independent copy of imported resources.</p>
+<figure class="compact"><img src="docs/images/biblioteca-en.png" alt="English library with fictional named designs"><figcaption>Example library created for this guide.</figcaption></figure></section>
+<section id="restore"><h2>Restore original icons</h2><ol><li>Check History for pending operations. Select the same folders in the same mode.</li><li>Click Restore original… and confirm. The engine restores the original .directory metadata and icon.</li><li>Press F5 if Dolphin does not refresh.</li></ol><div class="callout">If folders move, are replaced, .directory changes externally, permissions are uncertain or an operation is interrupted, do not force restoration. Keep backups and review History. <a href="docs/RESTORATION.md">Restoration procedure.</a></div></section>
+<section id="diagnostics"><h2>Requirements and diagnostics</h2><p>Kubuntu: <code>python3-pyside6.qtwidgets</code> and <code>python3-pyside6.qtsvg</code>. CachyOS: <code>pyside6</code> from official repositories. PyQt5/6 are existing compatibility paths with separate license terms. No Python, Qt or other dependencies are bundled.</p>
+<pre>sha256sum -c --quiet MANIFEST.sha256
+sh diagnostico.sh --xdg
+sh diagnostico.sh --paquete
+sh diagnostico.sh --texto</pre><p>Ordinary 775 directories and 664 files are accepted only with a proven private primary group. Internal stores require private permissions. No symlinks, network, external mounts, third-party writes or uncertain ACLs. Never use sudo or recursive chmod. <a href="docs/PERMISSIONS.md">Permissions policy.</a></p></section>
+<section id="remove"><h2>Update or uninstall</h2><p>Close other versions and check History. 1.0.0 can coexist with earlier versions, but if you installed the earlier Spanish-only review build of 1.0.0, remove it using its own manager before installing the bilingual build. Help → Manage installation… or desinstalar.sh removes this version and its shortcuts only. Favorites, icons, settings and backups remain. Restore icons first if desired.</p></section>
+<footer>GEOFRONT Folder Studio · 1.0.0 · Public release · kntbr-01 · <a href="README.md">Manual</a> · <a href="GUIA_INSTALACION.html">Español</a> · <a href="THIRD_PARTY.md">Credits</a> · <a href="SECURITY.md">Security</a></footer>
+</main></body></html>
